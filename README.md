@@ -1,63 +1,26 @@
-# 👋 Hi, I'm Abdullah Mokhtar
+# Abdullah Mokhtar
 
-**Junior AI Engineer** — I turn models into reliable software:
-**computer vision** pipelines, **recommendation** backends, and **tabular prediction** systems.
-Currently expanding into **LLMs, RAG, and autonomous agents**.
+**Applied AI / ML Engineer · Mansoura, Egypt**
 
----
+I build Python tools for evaluating machine learning experiments and turning models into usable applications. I’m interested in the engineering questions behind a result: what data was held out, what can fail at inference time, and what another developer can verify from a fresh checkout.
 
-## 🎯 What I Build
+## Selected work
 
-| Area | What I've Done |
-|------|---------------|
-| **Computer Vision** | YOLOv8 + DeepSORT vehicle detection, tracking, and speed estimation from video — real-time dashboard + CLI |
-| **Recommendation Systems** | Neural Collaborative Filtering (GMF + MLP) on MovieLens 1M — FastAPI backend + Streamlit UI, Hit Rate@10 evaluation |
-| **Tabular ML** | 7-model regression comparison (XGBoost best, R²=0.98) for calorie prediction — interactive Streamlit app |
-| **ML Engineering** | Model serving with FastAPI, Dockerized apps, evaluation pipelines (Hit Rate, NDCG), CI/CD structure |
-| **LLMs & RAG (learning)** | Exploring retrieval-augmented generation, vector search, agentic workflows, and tool use |
+| Project | What it demonstrates | Start here |
+| --- | --- | --- |
+| [AI Experiment Auditor](https://github.com/abdallah-mo/ai-experiment-auditor) | Offline checks for inconsistent run IDs, missing metrics and changed artifacts | [Synthetic handoff](https://github.com/abdallah-mo/ai-experiment-auditor/tree/main/examples) |
+| [Movie Recommendation System](https://github.com/abdallah-mo/movie-recommendation-system) | Neural collaborative filtering, temporal holdout, FastAPI and Streamlit | [API and ranking tests](https://github.com/abdallah-mo/movie-recommendation-system/tree/main/tests) |
+| [Calories Burnt Prediction](https://github.com/abdallah-mo/calories-burnt-prediction) | Paired CSV validation and training-fold selection across seven regressors | [Data contract](https://github.com/abdallah-mo/calories-burnt-prediction/blob/main/calorie_data.py) |
+| [Smart Traffic Analyzer](https://github.com/abdallah-mo/Ai-projects/tree/main/smart-traffic-analyzer) | Detection, tracking, line crossing and camera-specific speed calibration | [Geometry tests](https://github.com/abdallah-mo/Ai-projects/tree/main/smart-traffic-analyzer/tests) |
 
----
+The tests use synthetic examples. The project guides separate software checks from model benchmarks and describe what still needs evaluation.
 
-## 🚀 Featured Projects
+## Engineering and learning
 
-| Project | Approach | Highlights |
-|---------|----------|------------|
-| **[Movie Recommendation System](https://github.com/abdallah-mo/Ai-projects/tree/main/Recommendation%20System)** | Neural Collaborative Filtering — GMF + MLP fusion; trained on MovieLens 1M | FastAPI REST API + Streamlit UI · Hit Rate@10 evaluation · Docker-ready |
-| **[Smart Traffic Analyzer](https://github.com/abdallah-mo/Ai-projects/tree/main/smart-traffic-analyzer)** | YOLOv8 detection → DeepSORT tracking → virtual-line counting → speed estimation (pixels-to-m calibration) | Real-time annotated video · per-class counts · CSV export · Streamlit dashboard + CLI |
-| **[Calories Burnt Prediction](https://github.com/abdallah-mo/Ai-projects/tree/main/Regression%20Projects)** | 7 regression models compared; XGBoost best (R²=0.98, RMSE=3.5); cross-validation | Multi-page Streamlit app · data exploration · training · prediction · performance view · XGBoost + Scikit-learn |
+**In these projects:** Python, NumPy, pandas, scikit-learn, TensorFlow/Keras, OpenCV, FastAPI, Streamlit, pytest and GitHub Actions.
 
-> All projects are self-contained with structured READMEs and reproducible setup.
+**Currently learning:** retrieval-augmented generation, agent workflows and ML monitoring. My [notebook archive](https://github.com/abdallah-mo/learning-experiments) covers earlier classification, clustering and digit recognition exercises.
 
----
+Also exploring [VoxType](https://github.com/abdallah-mo/voxtype), a simulated dictation review flow. [InBetween](https://github.com/abdallah-mo/inbetween) is a separate vanilla JavaScript activity picker.
 
-## 📈 Current Focus
-
-- 🧠 **LLMs & RAG** — retrieval-augmented generation, vector embeddings, chunking strategies, evaluation
-- 🤖 **Autonomous Agents** — tool use, planning loops, multi-step reasoning
-- 👁️ **Computer Vision** — YOLOv11, SAM, video understanding, real-time edge inference
-- ⚙️ **MLOps** — model packaging, monitoring, reproducible training, CI for ML
-
----
-
-## 🛠️ Stack
-
-Python · TensorFlow/Keras · PyTorch · Scikit-learn · XGBoost · OpenCV · Ultralytics YOLO · DeepSORT · FastAPI · Streamlit · Docker · PostgreSQL · Zod · Vitest · GitHub Actions
-
----
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdallah-mokhtar-88684b355)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdlluhmoktar615@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdallah-mo)
-
----
-
-## 📊 GitHub Stats
-
-![Abdallah's GitHub stats](https://github-readme-stats.vercel.app/api?username=abdallah-mo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abdallah-mo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
----
-
-🏡 Mansoura, Egypt · Open to AI/ML roles
+[LinkedIn](https://www.linkedin.com/in/abdallah-mokhtar-88684b355) · [Original project index](https://github.com/abdallah-mo/Ai-projects)
